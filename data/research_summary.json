@@ -1,0 +1,24 @@
+{
+    "sentiment_model": "/kaggle/working/version_2/models/sentnob_weighted_banglabert",
+    "emotion_model": "/kaggle/working/version_2/models/focal_lr_3e5",
+    "primary_metric": "Macro F1",
+    "random_seed": 42,
+    "sentiment_test_results": {
+        "Accuracy": 0.7163798597833014,
+        "Macro F1": 0.6797607931057872,
+        "Weighted F1": 0.7111874217114438
+    },
+    "emotion_test_results": {
+        "micro_f1": 0.6590038314,
+        "macro_f1": 0.5729292133,
+        "exact_match": 0.4708520179,
+        "hamming_loss": 0.1396860987
+    },
+    "limitations": [
+        "Admin and domain distribution shift",
+        "Minority emotion imbalance",
+        "Single-seed final candidate",
+        "Repeated use of existing test split",
+        "External validation pending"
+    ]
+}
